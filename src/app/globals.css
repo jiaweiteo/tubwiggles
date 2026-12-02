@@ -1,0 +1,182 @@
+:root {
+  /* Warm Daylight Run-Club Editorial — Light Mode (Default) */
+  --bg-canvas: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2ede4;
+  --border-default: #ddd5c8;
+  --border-interactive: #767065;
+
+  --text-primary: #14231d;
+  --text-muted: #4b5b54;
+
+  --accent-primary: #c63b19;
+  --accent-primary-hover: #a83013;
+  --text-on-primary: #ffffff;
+
+  --accent-secondary: #185e48;
+  --accent-secondary-hover: #124b39;
+  --text-on-secondary: #ffffff;
+
+  --accent-warning: #9a5b0c;
+  --accent-warning-bg: #fdf3e3;
+  --accent-danger: #b42318;
+  --accent-danger-bg: #fdeceb;
+  --accent-success-bg: #e7f5ef;
+  --accent-primary-bg: #fcebe6;
+
+  --shadow-sm: 0 1px 2px rgba(20, 35, 29, 0.06);
+  --shadow-md: 0 6px 18px rgba(20, 35, 29, 0.08);
+  --shadow-lg: 0 14px 36px rgba(20, 35, 29, 0.14);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  --header-height: 64px;
+  --bottom-nav-height: 68px;
+  --max-width: 1180px;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #111614;
+  --bg-surface: #19211e;
+  --bg-subtle: #222d28;
+  --border-default: #2f3f38;
+  --border-interactive: #6e8077;
+
+  --text-primary: #f3f1eb;
+  --text-muted: #9fb0a8;
+
+  --accent-primary: #f06440;
+  --accent-primary-hover: #f47c5d;
+  --text-on-primary: #14231d;
+
+  --accent-secondary: #34a882;
+  --accent-secondary-hover: #47bc96;
+  --text-on-secondary: #111614;
+
+  --accent-warning: #f5a623;
+  --accent-warning-bg: #2e2412;
+  --accent-danger: #f97066;
+  --accent-danger-bg: #321918;
+  --accent-success-bg: #132c24;
+  --accent-primary-bg: #301c17;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-body), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Leaflet map container overrides */
+.leaflet-container {
+  font-family: var(--font-body), sans-serif;
+  background: var(--bg-subtle);
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+  box-shadow: var(--shadow-md);
+}
+
+.tw-map-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 3px 10px rgba(20, 35, 29, 0.35);
+  font-weight: 700;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.tw-map-pin--club {
+  background: #c63b19;
+}
+
+.tw-map-pin--casual {
+  background: #185e48;
+}
